@@ -52,7 +52,7 @@ public class YoutubeFetcherService : IYoutubeFetcherService
                 });
             }
 
-            // 3. Validación post-red: ¿la playlist estaba vacía?
+            // 3. Validación post-red para ver si la playlist estaba vacía
             if (videos.Count == 0)
             {
                 return Result<IReadOnlyList<PlaylistVideoInfo>>.Failure(AppError.EmptyPlaylist());
